@@ -6,7 +6,6 @@ __pycache__/
 env/
 venv/
 ENV/
-.env
 *.env
 
 # Django
@@ -18,10 +17,11 @@ static/
 .DS_Store
 
 # VS Code
-.vscode/
 
 # Logs
 *.log
 
 # Pytest
 .pytest_cache/
+config.bat
+node_modules
